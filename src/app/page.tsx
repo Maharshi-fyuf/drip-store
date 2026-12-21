@@ -71,11 +71,9 @@ export default function Home() {
         {/* Checkout Demo Section */}
         <section className="mt-24 border-t border-neutral-800 pt-16">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-white mb-4">Secure Checkout</h2>
+            <h2 className="text-3xl font-bold text-white mb-4">Checkout demo</h2>
             <p className="text-neutral-400 max-w-xl mx-auto">
-              AES-256 Encrypted. Zero-Knowledge Proof Architecture.
-              <br />
-              <span className="text-xs text-neutral-600 uppercase tracking-widest mt-2 block">Powered by DRIP PAY</span>
+              Preview the confirmation flow. This is not a real checkout.
             </p>
           </div>
           <PaymentForm />
